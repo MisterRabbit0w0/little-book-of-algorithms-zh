@@ -12,10 +12,9 @@ export default defineConfig({
   title: '小小算法书',
   description: 'The Little Book of Algorithms · 中文翻译版',
 
-  // 若部署到 https://misterrabbit0w0.github.io/little-book-of-algorithms-zh/
-  // 请把 base 改为 '/little-book-of-algorithms-zh/'
-  // 若部署到独立域名 / repo 根，保持 '/'
-  base: '/book/',
+  // 部署到 https://misterrabbit0w0.github.io/little-book-of-algorithms-zh/
+  // —— 作为独立仓库的 GitHub Pages，base 必须是仓库名（带前后斜杠）
+  base: '/little-book-of-algorithms-zh/',
 
   lastUpdated: true,
   cleanUrls: true,
