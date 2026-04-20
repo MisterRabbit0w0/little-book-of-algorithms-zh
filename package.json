@@ -1,0 +1,18 @@
+{
+  "name": "little-book-of-algorithms-zh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Little Book of Algorithms · 中文翻译版",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.5.0"
+  },
+  "dependencies": {
+    "katex": "^0.16.45"
+  }
+}

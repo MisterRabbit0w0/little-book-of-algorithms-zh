@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="300" viewBox="0 0 260 300">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9a8d4"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#be185d"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="24" width="180" height="252" rx="8" fill="url(#cover)"/>
+  <rect x="30" y="24" width="12" height="252" rx="3" fill="url(#spine)"/>
+  <text x="120" y="110" text-anchor="middle" font-family="serif" font-size="22" font-weight="700" fill="#fff">小小</text>
+  <text x="120" y="140" text-anchor="middle" font-family="serif" font-size="22" font-weight="700" fill="#fff">算法书</text>
+  <line x1="70" y1="158" x2="170" y2="158" stroke="#fff" stroke-width="1" opacity=".6"/>
+  <text x="120" y="182" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#fff" opacity=".85">The Little Book</text>
+  <text x="120" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#fff" opacity=".85">of Algorithms</text>
+  <text x="120" y="248" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#fff" opacity=".7">中文翻译版</text>
+</svg>
